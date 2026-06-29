@@ -1,4 +1,4 @@
-
+premium bedwars Scripts offers the most advanced bedwars Script, with invisibility and silent aim. Perfect for dominating any match.
 
 
 
